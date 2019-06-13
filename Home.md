@@ -5,7 +5,8 @@ Welcome to the HighPower-Mechaduino wiki!
 ### Requirements
 * maximum output current >=10A
 * maximum output voltage >= 45V
-* allow micro-stepping (either manually by controlling the current, or integrated)
+* allow micro-stepping
+* allow tor-queue control? (either manually by controlling the current, or integrated)
 
 ### Usable controllers
 
