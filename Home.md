@@ -16,3 +16,4 @@ Welcome to the HighPower-Mechaduino wiki!
 | A3985         | € 6.43    | external   | integrated DAC for current control                                |
 | TMC5160       | € 5.02    | external   | sophisticated integrated controller                               |
 | DRV8432       | € 10,61   | integrated | up to 12A continuous, 4 PCM channels, no dynamic current setting? |
+| powerSTEP01   | € 10,71   | integrated | up to 12A, 85V, current sensing mode and microstepping            |
